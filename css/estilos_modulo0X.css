@@ -38,10 +38,10 @@ ul {
     margin-left: 20px;
 }
 
-/* Footer: más opaco y texto centrado */
+
 footer {
-    background-color: rgba(52, 152, 219, 0.98); /* azul #3498db con opacidad 0.98 */
-    color: #ffffff; /* texto en blanco para contraste */
-    text-align: center;
-    padding: 1rem 0;
+    background-color: rgba(52, 152, 219, 0.9);
+    color: #ffffff; 
+    text-align: center; 
+    padding: 1rem 0; 
 }
